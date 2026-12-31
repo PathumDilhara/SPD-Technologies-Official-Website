@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, MessageCircle, MapPin, ArrowUpRight } from "lucide-react";
+import { EmailTrigger } from "@/components/EmailTrigger";
 import { NAV_LINKS, SERVICES, SITE } from "@/lib/site";
 
 export function Footer() {
@@ -83,13 +84,12 @@ export function Footer() {
             </h3>
             <ul className="mt-5 space-y-3.5">
               <li>
-                <a
-                  href={SITE.emailHref}
-                  className="group flex items-start gap-3 text-sm text-white/80 transition-colors hover:text-[#00A8FF]"
+                <EmailTrigger
+                  className="group flex cursor-pointer items-start gap-3 text-left text-sm text-white/80 transition-colors hover:text-[#00A8FF]"
                 >
                   <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#00A8FF]" aria-hidden="true" />
                   <span className="break-all">{SITE.email}</span>
-                </a>
+                </EmailTrigger>
               </li>
               <li>
                 <a

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import { EmailTrigger } from "@/components/EmailTrigger";
 import { NAV_LINKS, SITE } from "@/lib/site";
 
 export function Navbar() {
@@ -134,12 +135,11 @@ export function Navbar() {
               Chat on WhatsApp
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
-            <a
-              href={SITE.emailHref}
-              className="inline-flex w-full items-center justify-center rounded-xl border border-[#E3ECF8] bg-[#F4F8FF] px-4 py-3 text-sm font-semibold text-[#061638] hover:border-[#0756C9]/30"
+            <EmailTrigger
+              className="inline-flex w-full cursor-pointer items-center justify-center rounded-xl border border-[#E3ECF8] bg-[#F4F8FF] px-4 py-3 text-sm font-semibold text-[#061638] hover:border-[#0756C9]/30"
             >
               {SITE.email}
-            </a>
+            </EmailTrigger>
           </div>
         </div>
       )}

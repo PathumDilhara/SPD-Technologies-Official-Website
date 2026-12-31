@@ -1,4 +1,5 @@
 import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import { EmailTrigger } from "@/components/EmailTrigger";
 import { SITE } from "@/lib/site";
 
 interface CtaBannerProps {
@@ -48,13 +49,12 @@ export function CtaBanner({
                 Chat on WhatsApp
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
-              <a
-                href={SITE.emailHref}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-all hover:bg-white/20 sm:w-auto"
+              <EmailTrigger
+                className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-all hover:bg-white/20 sm:w-auto"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
                 Email SPD Technologies
-              </a>
+              </EmailTrigger>
             </div>
             <p className="mt-6 text-xs text-white/55">
               {SITE.email} &middot; WhatsApp: {SITE.whatsappNumber} &middot; {SITE.country}

@@ -7,6 +7,7 @@ import {
   MessageCircle,
   Clock,
 } from "lucide-react";
+import { EmailTrigger } from "@/components/EmailTrigger";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -71,9 +72,8 @@ export default function ContactPage() {
               </span>
             </a>
 
-            <a
-              href={SITE.emailHref}
-              className="card-elevated group flex flex-col rounded-3xl p-8"
+            <EmailTrigger
+              className="card-elevated group flex cursor-pointer flex-col rounded-3xl p-8 text-left"
             >
               <div className="flex h-13 w-13 items-center justify-center rounded-2xl bg-[#061638] text-[#00A8FF] shadow-sm">
                 <Mail className="h-6 w-6" aria-hidden="true" />
@@ -97,7 +97,7 @@ export default function ContactPage() {
                   aria-hidden="true"
                 />
               </span>
-            </a>
+            </EmailTrigger>
 
             <div className="flex flex-col rounded-3xl border border-[#E3ECF8] bg-[#F4F8FF]/60 p-8">
               <div className="flex h-13 w-13 items-center justify-center rounded-2xl bg-white text-[#0756C9] shadow-xs ring-1 ring-[#E3ECF8]">
@@ -162,13 +162,12 @@ export default function ContactPage() {
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
                     Message on WhatsApp
                   </a>
-                  <a
-                    href={SITE.emailHref}
-                    className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/20"
+                  <EmailTrigger
+                    className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/20"
                   >
                     <Mail className="h-4 w-4" aria-hidden="true" />
                     Email Brief
-                  </a>
+                  </EmailTrigger>
                 </div>
               </div>
             </div>
