@@ -124,6 +124,46 @@ body {
   }
 }
 
+@keyframes ny-star-twinkle {
+  0%,
+  100% {
+    transform: scale(0.72) rotate(0deg);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.18) rotate(22deg);
+    opacity: 1;
+  }
+}
+
+@keyframes ny-streak {
+  0% {
+    transform: translateX(-120%);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(320%);
+    opacity: 0;
+  }
+}
+
+@keyframes ny-rays-spin {
+  0% {
+    transform: translateX(-50%) rotate(0deg);
+    opacity: 0.42;
+  }
+  50% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateX(-50%) rotate(360deg);
+    opacity: 0.42;
+  }
+}
+
 .ny-particle {
   animation-name: ny-float;
   animation-timing-function: ease-in-out;
@@ -134,29 +174,77 @@ body {
   animation: ny-sparkle 2.8s ease-in-out infinite;
 }
 
+.ny-star {
+  animation: ny-star-twinkle 3.2s ease-in-out infinite;
+}
+
 .ny-fade-up {
-  animation: ny-fade-up 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: ny-fade-up 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .ny-circuit-pulse {
   animation: ny-circuit-pulse 5.5s ease-in-out infinite;
 }
 
-.ny-shimmer-2027 {
+.ny-gold-streak {
   background: linear-gradient(
-    115deg,
-    #ffffff 10%,
-    #e6f2ff 28%,
-    #00a8ff 48%,
-    #ffd87a 66%,
-    #ffffff 88%
+    90deg,
+    transparent 0%,
+    rgba(255, 215, 0, 0.18) 35%,
+    rgba(255, 244, 196, 0.85) 50%,
+    rgba(255, 215, 0, 0.25) 65%,
+    transparent 100%
   );
-  background-size: 240% 240%;
+  animation: ny-streak 4.8s ease-in-out infinite;
+}
+
+.ny-rays {
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(255, 208, 77, 0.08) 0deg 8deg,
+    transparent 8deg 24deg
+  );
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 0.9) 0%, transparent 68%);
+  -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 0.9) 0%, transparent 68%);
+  animation: ny-rays-spin 36s linear infinite;
+}
+
+.ny-banner-gold {
+  background: linear-gradient(
+    110deg,
+    #f2c14e 0%,
+    #fff6cc 35%,
+    #ffd700 58%,
+    #ffeaa3 82%,
+    #d49a1a 100%
+  );
+  background-size: 220% 220%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 0 26px rgba(0, 168, 255, 0.35));
-  animation: ny-shimmer 6s ease-in-out infinite;
+  animation: ny-shimmer 5.5s ease-in-out infinite;
+}
+
+.ny-gold-2027 {
+  background: linear-gradient(
+    120deg,
+    #a87414 0%,
+    #e5b23a 16%,
+    #fff5c0 30%,
+    #ffd24c 44%,
+    #fff9db 56%,
+    #d99f1e 72%,
+    #ffe799 86%,
+    #9e6c11 100%
+  );
+  background-size: 260% 260%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 22px rgba(255, 208, 77, 0.42))
+    drop-shadow(0 0 42px rgba(0, 168, 255, 0.24))
+    drop-shadow(0 6px 14px rgba(0, 0, 0, 0.5));
+  animation: ny-shimmer 5.2s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -170,9 +258,13 @@ body {
   }
   .ny-particle,
   .ny-sparkle,
+  .ny-star,
   .ny-fade-up,
   .ny-circuit-pulse,
-  .ny-shimmer-2027 {
+  .ny-gold-streak,
+  .ny-rays,
+  .ny-banner-gold,
+  .ny-gold-2027 {
     animation: none;
   }
 }
