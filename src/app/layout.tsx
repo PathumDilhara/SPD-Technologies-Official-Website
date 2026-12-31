@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { EmailModalProvider } from "@/components/EmailModalProvider";
+import { NewYearCelebration } from "@/components/NewYearCelebration";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
@@ -81,6 +82,7 @@ export default function RootLayout({
       <body className="flex min-h-screen flex-col font-sans bg-white text-[#061638]">
         <EmailModalProvider>
           <Navbar />
+          <NewYearCelebration />
           <main className="flex-1">{children}</main>
           <Footer />
         </EmailModalProvider>
