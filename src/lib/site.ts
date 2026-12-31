@@ -6,7 +6,7 @@ export const SITE = {
     "SPD Technologies builds secure mobile applications, modern web platforms, reliable backend systems and intelligent AI-powered solutions.",
   email: "spdtechnologies.support@gmail.com",
   emailHref: "mailto:spdtechnologies.support@gmail.com",
-  formSubmitAjaxUrl: "https://formsubmit.co/ajax/02c550ef3c241800656581c3897d2e13",
+  formSubmitAjaxUrl: "https://formsubmit.co/ajax/spdtechnologies.support@gmail.com",
   whatsappNumber: "0764601499",
   whatsappIntl: "+94 76 460 1499",
   whatsappHref: "https://wa.me/94764601499",
