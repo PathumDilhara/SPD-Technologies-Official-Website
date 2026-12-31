@@ -8,6 +8,8 @@
   --color-brand-surface: #F4F8FF;
   --color-brand-border: #E3ECF8;
 
+  --font-plus-jakarta: "Plus Jakarta Sans";
+  --font-jetbrains-mono: "JetBrains Mono";
   --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 }
